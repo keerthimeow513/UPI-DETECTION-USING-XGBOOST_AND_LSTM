@@ -19,7 +19,7 @@ dependencies = [
     "scipy>=1.11.0",
     "scikit-learn>=1.3.0",
     "xgboost>=2.0.0",
-    "tensorflow>=2.14.0",
+    "tensorflow>=2.21.0",
     "shap>=0.43.0",
 
     # Web Framework
